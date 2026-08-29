@@ -45,6 +45,10 @@ The diagram filenames retain terminology from the original university assignment
 
 This repository is a cleaned public portfolio edition of a university Software Design course project. Submission documents and personal academic identifiers are intentionally excluded.
 
+## Academic integrity
+
+Original academic project developed by Marko Mijanović. Reuse does not constitute authorship and must comply with applicable academic-integrity rules.
+
 ## License
 
 Distributed under the MIT License. See `LICENSE` for details.
